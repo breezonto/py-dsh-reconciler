@@ -1,0 +1,101 @@
+id,title,year,directors,genres,rating
+tt0111161,The Shawshank Redemption,1994,Frank Darabont,Drama,9.3
+tt0068646,The Godfather,1972,Francis Ford Coppola,Crime;Drama,9.2
+tt0468569,The Dark Knight,2008,Christopher Nolan,Action;Crime;Drama,9.0
+tt0071562,The Godfather Part II,1974,Francis Ford Coppola,Crime;Drama,9.0
+tt0110912,Pulp Fiction,1994,Quentin Tarantino,Crime;Drama,8.9
+tt0108052,Schindler's List,1993,Steven Spielberg,Biography;Drama;History,9.0
+tt0167260,The Lord of the Rings: The Return of the King,2003,Peter Jackson,Adventure;Fantasy,9.0
+tt0120737,The Lord of the Rings: The Fellowship of the Ring,2001,Peter Jackson,Adventure;Fantasy,8.9
+tt0167261,The Lord of the Rings: The Two Towers,2002,Peter Jackson,Adventure;Fantasy,8.8
+tt0060196,The Good the Bad and the Ugly,1966,Sergio Leone,Western,8.8
+tt0109830,Forrest Gump,1994,Robert Zemeckis,Drama;Romance,8.8
+tt0137523,Fight Club,1999,David Fincher,Drama,8.8
+tt1375666,Inception,2010,Christopher Nolan,Action;Sci-Fi,8.8
+tt0080684,Star Wars: Episode V - The Empire Strikes Back,1980,Irvin Kershner,Action;Adventure;Fantasy,8.7
+tt0133093,The Matrix,1999,Lana Wachowski;Lilly Wachowski,Action;Sci-Fi,8.7
+tt0099685,Goodfellas,1990,Martin Scorsese,Biography;Crime;Drama,8.7
+tt0073486,One Flew Over the Cuckoo's Nest,1975,Milos Forman,Drama,8.7
+tt0114369,Se7en,1995,David Fincher,Crime;Mystery;Thriller,8.6
+tt0102926,The Silence of the Lambs,1991,Jonathan Demme,Crime;Thriller,8.6
+tt0038650,It's a Wonderful Life,1946,Frank Capra,Drama;Family;Fantasy,8.6
+tt0120815,Saving Private Ryan,1998,Steven Spielberg,Drama;War,8.6
+tt0816692,Interstellar,2014,Christopher Nolan,Adventure;Drama;Sci-Fi,8.6
+tt0120689,The Green Mile,1999,Frank Darabont,Crime;Drama;Fantasy,8.6
+tt0050083,12 Angry Men,1957,Sidney Lumet,Crime;Drama,9.0
+tt0076759,Star Wars: Episode IV - A New Hope,1977,George Lucas,Action;Adventure;Fantasy,8.6
+tt0118799,Life Is Beautiful,1997,Roberto Benigni,Comedy;Drama;Romance,8.6
+tt0103064,Terminator 2: Judgment Day,1991,James Cameron,Action;Sci-Fi,8.6
+tt0088763,Back to the Future,1985,Robert Zemeckis,Adventure;Comedy;Sci-Fi,8.5
+tt0245429,Spirited Away,2001,Hayao Miyazaki,Animation;Adventure;Family,8.6
+tt0253474,The Pianist,2002,Roman Polanski,Biography;Drama;Music,8.5
+tt0172495,Gladiator,2000,Ridley Scott,Action;Adventure;Drama,8.5
+tt0112573,Braveheart,1995,Mel Gibson,Biography;Drama;History,8.4
+tt0407887,The Departed,2006,Martin Scorsese,Crime;Drama;Thriller,8.5
+tt1675434,The Intouchables,2011,Olivier Nakache;Éric Toledano,Biography;Comedy;Drama,8.5
+tt0482571,The Prestige,2006,Christopher Nolan,Drama;Mystery;Sci-Fi,8.5
+tt0064116,Once Upon a Time in the West,1968,Sergio Leone,Western,8.5
+tt0120382,The Truman Show,1998,Peter Weir,Comedy;Drama,8.2
+tt2582802,Whiplash,2014,Damien Chazelle,Drama;Music,8.5
+tt0110413,Léon: The Professional,1994,Luc Besson,Action;Crime;Drama,8.5
+tt0209144,Memento,2000,Christopher Nolan,Mystery;Thriller,8.4
+tt0095327,Grave of the Fireflies,1988,Isao Takahata,Animation;Drama;War,8.5
+tt0047478,Seven Samurai,1954,Akira Kurosawa,Action;Drama,8.6
+tt0114709,Toy Story,1995,John Lasseter,Animation;Adventure;Comedy,8.3
+tt0361748,Inglourious Basterds,2009,Quentin Tarantino,Adventure;Drama;War,8.4
+tt0082971,Raiders of the Lost Ark,1981,Steven Spielberg,Action;Adventure,8.4
+tt0062622,2001: A Space Odyssey,1968,Stanley Kubrick,Adventure;Sci-Fi,8.3
+tt0114814,The Usual Suspects,1995,Bryan Singer,Crime;Mystery;Thriller,8.5
+tt0081505,The Shining,1980,Stanley Kubrick,Drama;Horror,8.4
+tt0105695,Unforgiven,1992,Clint Eastwood,Drama;Western,8.2
+tt1853728,Django Unchained,2012,Quentin Tarantino,Drama;Western,8.4
+tt0993846,The Wolf of Wall Street,2013,Martin Scorsese,Biography;Comedy;Crime,8.2
+tt0078748,Alien,1979,Ridley Scott,Horror;Sci-Fi,8.5
+tt0088247,The Terminator,1984,James Cameron,Action;Sci-Fi,8.1
+tt0078788,Apocalypse Now,1979,Francis Ford Coppola,Drama;War,8.4
+tt0910970,WALL·E,2008,Andrew Stanton,Animation;Adventure;Family,8.4
+tt4154756,Avengers: Infinity War,2018,Anthony Russo;Joe Russo,Action;Adventure;Sci-Fi,8.4
+tt0848228,The Avengers,2012,Joss Whedon,Action;Adventure;Sci-Fi,8.0
+tt0317248,City of God,2002,Fernando Meirelles;Kátia Lund,Crime;Drama,8.6
+tt0095765,Cinema Paradiso,1988,Giuseppe Tornatore,Drama;Romance,8.5
+tt0119698,Princess Mononoke,1997,Hayao Miyazaki,Animation;Adventure;Fantasy,8.3
+tt0120586,American History X,1998,Tony Kaye,Drama,8.5
+tt0266697,Kill Bill: Vol. 1,2003,Quentin Tarantino,Action;Crime;Thriller,8.1
+tt0169547,American Beauty,1999,Sam Mendes,Drama,8.4
+tt0073195,Jaws,1975,Steven Spielberg,Adventure;Thriller,8.1
+tt0086190,Star Wars: Episode VI - Return of the Jedi,1983,Richard Marquand,Action;Adventure;Fantasy,8.3
+tt0120338,Titanic,1997,James Cameron,Drama;Romance,7.9
+tt1201607,Harry Potter and the Deathly Hallows: Part 2,2011,David Yates,Adventure;Fantasy,8.1
+tt0241527,Harry Potter and the Sorcerer's Stone,2001,Chris Columbus,Adventure;Family;Fantasy,7.7
+tt0107290,Jurassic Park,1993,Steven Spielberg,Adventure;Sci-Fi;Thriller,8.2
+tt0317705,The Incredibles,2004,Brad Bird,Animation;Action;Adventure,8.0
+tt0198781,Monsters Inc.,2001,Pete Docter,Animation;Adventure;Comedy,8.1
+tt2096673,Inside Out,2015,Pete Docter,Animation;Adventure;Comedy,8.2
+tt0457430,Pan's Labyrinth,2006,Guillermo del Toro,Drama;Fantasy;War,8.2
+tt0117951,Trainspotting,1996,Danny Boyle,Drama,8.1
+tt0054215,Psycho,1960,Alfred Hitchcock,Horror;Mystery;Thriller,8.5
+tt0034583,Casablanca,1942,Michael Curtiz,Drama;Romance;War,8.5
+tt0057012,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,1964,Stanley Kubrick,Comedy;War,8.4
+tt0084787,The Thing,1982,John Carpenter,Horror;Mystery;Sci-Fi,8.2
+tt0095016,Die Hard,1988,John McTiernan,Action;Thriller,8.2
+tt0105236,Reservoir Dogs,1992,Quentin Tarantino,Crime;Thriller,8.3
+tt0469494,There Will Be Blood,2007,Paul Thomas Anderson,Drama,8.2
+tt0101414,Beauty and the Beast,1991,Gary Trousdale;Kirk Wise,Animation;Family;Fantasy,8.0
+tt0110357,The Lion King,1994,Roger Allers;Rob Minkoff,Animation;Adventure;Drama,8.5
+tt0167404,The Sixth Sense,1999,M. Night Shyamalan,Drama;Mystery;Thriller,8.2
+tt0119217,Good Will Hunting,1997,Gus Van Sant,Drama;Romance,8.3
+tt0086250,Scarface,1983,Brian De Palma,Crime;Drama,8.3
+tt0090605,Aliens,1986,James Cameron,Action;Adventure;Sci-Fi,8.4
+tt0118715,The Big Lebowski,1998,Joel Coen;Ethan Coen,Comedy;Crime,8.1
+tt0032138,The Wizard of Oz,1939,Victor Fleming,Adventure;Family;Fantasy,8.1
+tt0043014,Sunset Boulevard,1950,Billy Wilder,Drama;Film-Noir,8.4
+tt0017136,Metropolis,1927,Fritz Lang,Drama;Sci-Fi,8.3
+tt0087843,Once Upon a Time in America,1984,Sergio Leone,Crime;Drama,8.3
+tt0050825,Paths of Glory,1957,Stanley Kubrick,Drama;War,8.4
+tt0112641,Casino,1995,Martin Scorsese,Crime;Drama,8.2
+tt0208092,Snatch,2000,Guy Ritchie,Comedy;Crime,8.3
+tt0435761,Toy Story 3,2010,Lee Unkrich,Animation;Adventure;Comedy,8.3
+tt0947798,Black Swan,2010,Darren Aronofsky,Drama;Thriller,8.0
+tt0268978,A Beautiful Mind,2001,Ron Howard,Biography;Drama,8.2
+tt0107048,Groundhog Day,1993,Harold Ramis,Comedy;Fantasy;Romance,8.0
+tt0139654,Training Day,2001,Antoine Fuqua,Crime;Drama;Thriller,7.7

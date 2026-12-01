@@ -1,0 +1,57 @@
+{
+  "name": "Reconciliation Service",
+  "version": "0.1.0",
+  "documentation": "https://www.w3.org/community/reports/reconciliation/CG-FINAL-specs-0.2-20230410/",
+  "cache": { "enabled": true, "ttl": 300, "maxsize": 1000 },
+  "providers": [
+    {
+      "type": "federated",
+      "id": "wikidata",
+      "name": "Wikidata",
+      "endpoint": "https://wikidata.reconci.link/en/api",
+      "timeout": 20
+    },
+    {
+      "type": "native",
+      "id": "movies",
+      "name": "Movies (sample dataset)",
+      "identifier_space": "https://www.imdb.com/title/",
+      "schema_space": "https://schema.org/Movie",
+      "view_template": "https://www.imdb.com/title/{{id}}/",
+      "default_types": [{ "id": "https://schema.org/Movie", "name": "Movie" }],
+      "matching": { "strategy": "movie", "threshold": 0.8 },
+      "batch_size": 50,
+      "candidate_pool_size": 100,
+      "datasource": {
+        "type": "csv",
+        "path": "movies.csv",
+        "id_column": "id",
+        "name_column": "title",
+        "type_id": "https://schema.org/Movie",
+        "type_name": "Movie",
+        "columns": {
+          "year": { "column": "year", "kind": "int" },
+          "director": { "column": "directors", "kind": "list", "separator": ";" },
+          "genre": { "column": "genres", "kind": "list", "separator": ";" },
+          "rating": { "column": "rating", "kind": "float" }
+        }
+      }
+    },
+    {
+      "type": "native",
+      "id": "tmdb-movies",
+      "name": "TMDB Movies",
+      "identifier_space": "https://www.themoviedb.org/movie/",
+      "schema_space": "https://schema.org/Movie",
+      "view_template": "https://www.themoviedb.org/movie/{{id}}",
+      "default_types": [{ "id": "https://schema.org/Movie", "name": "Movie" }],
+      "matching": { "strategy": "movie", "threshold": 0.8 },
+      "batch_size": 50,
+      "candidate_pool_size": 20,
+      "datasource": {
+        "type": "tmdb",
+        "language": "en-US"
+      }
+    }
+  ]
+}
